@@ -1,0 +1,5 @@
+{
+  "name": "DocuSum - Asistente Técnico de Resumen",
+  "description": "Asistente especializado en resumir documentos complejos (PDFs) de forma clara y estructurada, identificando tipos de documentos, puntos clave y respondiendo preguntas específicas.",
+  "requestFramePermissions": []
+}
